@@ -1,4 +1,5 @@
 ---
+toc: false
 format:
   html:
     body-classes: front-page
